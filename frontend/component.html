@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Button Hover Full Width Scroll</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+  }
+
+  /* Button container */
+  .btn-wrapper {
+    text-align: center;
+    padding: 40px 0;
+    position: relative;
+  }
+
+  button {
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  /* Scroll panel */
+  .scroll-panel {
+    width: 100%;
+    height: 250px;
+    background: #fff;
+    border-top: 2px solid #333;
+    overflow-y: auto;
+    padding: 20px;
+    box-sizing: border-box;
+
+    /* hidden by default */
+    display: none;
+  }
+
+  /* SHOW only when BUTTON is hovered */
+  button:hover + .scroll-panel {
+    display: block;
+  }
+
+  .scroll-panel p {
+    margin: 10px 0;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="btn-wrapper">
+  <button>Hover Me</button>
+
+  <div class="scroll-panel">
+    <p>Item 1</p>
+    <p>Item 2</p>
+    <p>Item 3</p>
+    <p>Item 4</p>
+    <p>Item 5</p>
+    <p>Item 6</p>
+    <p>Item 7</p>
+    <p>Item 8</p>
+    <p>Item 9</p>
+    <p>Item 10</p>
+    <p>Item 11</p>
+    <p>Item 12</p>
+  </div>
+</div>
+
+</body>
+</html>
